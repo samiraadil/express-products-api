@@ -1,0 +1,17 @@
+{
+  "name": "express-products-api",
+  "version": "1.0.0",
+  "description": "Express API with MongoDB pagination and Redis cache",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongodb": "^6.12.0",
+    "redis": "^4.7.0"
+  }
+}
